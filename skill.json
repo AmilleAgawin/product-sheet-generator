@@ -1,0 +1,19 @@
+{
+  "name": "product-sheet-generator",
+  "description": "Generate professional HTML product sheets for AI Ambassador use cases. Creates self-contained HTML files with consistent branding, responsive design, and use-case-specific accent colors.",
+  "version": "1.0.0",
+  "author": "msg2ai",
+  "tags": [
+    "product-sheet",
+    "html",
+    "marketing",
+    "documentation",
+    "pdf-generation"
+  ],
+  "usage": "Use this skill when you need to create professional product sheets for AI Ambassador. Specify the use case (events, hotels, vacation-rentals, partner-assistants, nonprofit) and provide the content details.",
+  "examples": [
+    "Generate a product sheet for Events use case",
+    "Create a product sheet for Hotels with these features",
+    "Build a product sheet for Nonprofit audience"
+  ]
+}
